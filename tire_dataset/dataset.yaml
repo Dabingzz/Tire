@@ -1,0 +1,7 @@
+# 轮胎颗粒数据集配置文件
+path: D:\社会实践\OpenCV\代码\tire_dataset  # 数据集根目录
+train: images/train  # 训练集图片路径
+val: images/val      # 验证集图片路径
+
+nc: 1  # 类别数量
+names: ['tire_particle']  # 类别名称
